@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "feature_limit": 35000,
+  "selected_C": 1.0,
+  "python": "3.11.15",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "label_definition": "sign(historical fin_score); lexicon-derived weak labels, NOT human ground truth",
+  "split_strategy": "5-fold StratifiedGroupKFold first fold for test; 4-fold first inner fold for validation; group=videoId",
+  "counts": {
+    "input_rows": 130975,
+    "missing_required_rows": 0,
+    "empty_or_short_rows": 713,
+    "conflicting_label_rows": 0,
+    "cross_video_repeated_rows": 7349,
+    "same_comment_duplicate_rows": 8803,
+    "retained_rows": 114110,
+    "retained_videos": 1818,
+    "unique_texts_between_splits": true,
+    "shared_video_groups": 0
+  },
+  "dataset_access": "Original comments and model files are not distributed in this repository."
+}

@@ -1,0 +1,9 @@
+# Python 3.11 대표 분석 검증 환경
+numpy==2.4.6
+pandas==3.1.2
+scikit-learn==1.9.1
+matplotlib==3.11.2
+joblib==1.6.0
+ipykernel==7.4.0
+
+# 과거 선택 기능: konlpy, torch, transformers 등은 별도 설치가 필요합니다.

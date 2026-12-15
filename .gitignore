@@ -1,0 +1,20 @@
+# Private data and local artifacts
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+models/
+data/*
+!data/README.md
+results/representative/사람검토용_90개.csv
+results/representative/테스트_예측.csv
+results/representative/분할_목록.csv
+results/representative/실행정보.json
+archive/
+*.joblib
+*.pth
+*.h5
